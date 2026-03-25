@@ -1,0 +1,28 @@
+# Deep Research Configuration
+#
+# Include this block in your research request to override defaults.
+# Or copy this file and pass it as context to the agent.
+#
+# All fields are optional — unset fields use defaults.
+
+# Breadth controls how many search queries per sub-question.
+# narrow: 3-5 total queries (quick scan)
+# medium: 8-15 total queries (standard research)
+# wide: 20-30 total queries (comprehensive)
+breadth: medium
+
+# Depth controls how many follow-up searches per point.
+# shallow: 1 search per point (surface level)
+# medium: 2-3 searches per point (solid coverage)
+# deep: 5+ searches per point (exhaustive)
+depth: medium
+
+# Maximum gap-filling iterations before forcing final synthesis.
+max_iterations: 3
+
+# Output format: "markdown" for human-readable, "json" for machine-readable.
+output_format: markdown
+
+# Output file path. Set to write the final report to a file.
+# null = print to stdout / return in conversation only.
+output_file: null
